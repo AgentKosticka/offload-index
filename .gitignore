@@ -6,3 +6,6 @@ bin/
 *.tmp
 /target/
 **/target/
+
+# Local Graphify index
+graphify-out/
