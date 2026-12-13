@@ -17,17 +17,22 @@ entries = json.loads(Path("index.json").read_text())
 check(isinstance(entries, list), "expected list")
 seen = set()
 owners = {}
+repositories = {}
 for entry in entries:
     name = entry["Name"]
     check(re.fullmatch(r"[a-z0-9][a-z0-9-]*", name), "bad name")
     check(entry["ID"].split("/") == [entry["Publisher"], name], "bad ID")
     check(owners.setdefault(name, entry["Publisher"]) == entry["Publisher"], "name conflict")
+    repository = entry["Repository"]
+    check(re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repository) and ".." not in repository, "bad repository")
+    check(repositories.setdefault(name, repository) == repository, "repository changed")
     version = entry["Version"]
     check(re.fullmatch(r"\d+\.\d+\.\d+([-+][\w.-]+)?", version), "bad version")
     check((name, version) not in seen, "duplicate")
     seen.add((name, version))
     url = urlparse(entry["URL"])
     check(url.scheme == "https" and url.netloc and not url.username, "bad source")
+    check(url.netloc == "github.com" and url.path == f"/{repository}/releases/download/v{version}/extension.offload", "source does not match repository and version")
     for key, n in [("SHA256", 64), ("Key", 64), ("Signature", 128)]:
         check(re.fullmatch("[a-f0-9]{" + str(n) + "}", entry[key]), key)
     check(entry["Description"] and entry["Core"], "missing metadata")

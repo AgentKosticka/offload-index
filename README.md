@@ -1,6 +1,6 @@
 # Offload extension index
 
-This repository publishes a signed, static catalog for the [Offload](https://github.com/AgentKosticka/Offload) CLI. Users can run `offload extension search` and `offload extension install NAME`. The client verifies the index against its embedded Ed25519 public key, then verifies each archive against its SHA-256 digest and publisher signature. The catalog is free to mirror without running a registry service.
+This repository publishes a signed catalog for the [Offload](https://github.com/AgentKosticka/Offload) CLI. Each record is a catalog-reviewed release and includes the extension's GitHub repository. Offload uses the signed catalog version as **latest verified** and reads the repository's signed GitHub releases to show **latest**. A newer repository release is visible immediately, but remains marked as not catalog reviewed. Installing a catalog version verifies its digest and publisher signature; choosing `NAME@latest` additionally checks the release signature against the publisher key trusted by the catalog. The catalog is free to mirror without running a registry service.
 
 ## Submit an extension
 
@@ -9,7 +9,7 @@ Run `offload extension publish --submit` from a clean public GitHub repository a
 ## Manual submission
 
 1. Read the [author guide](https://github.com/AgentKosticka/Offload/blob/main/docs/extensions.md). Publish source, versioned packages, permissions, a license and install instructions. Sign the package with your publisher key.
-2. Append a record to `index.json` in a pull request. Keep existing versions and use a unique lowercase short name matching the last section of your manifest ID. Use HTTPS release URLs. Include a link demonstrating publisher ownership.
+2. Append a record to `index.json` in a pull request. Keep existing versions and use a unique lowercase short name matching the last section of your manifest ID. Set `Repository` to the public `OWNER/REPOSITORY` that publishes the extension and use its HTTPS versioned release URL. Include a link demonstrating publisher ownership.
 3. Run `python3 validate.py`. The checks verify metadata and signature syntax without executing submissions. Do not edit the index signature.
 4. Maintainers check ownership, image provenance, requested capabilities, source and package integrity. Verify the submitted package offline against the supplied public key before approving. Prepare an updated detached signature in a trusted checkout and merge the reviewed index and signature together.
 
