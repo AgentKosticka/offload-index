@@ -4,6 +4,10 @@ This repository publishes a signed, static catalog for the [Offload](https://git
 
 ## Submit an extension
 
+Run `offload extension publish --submit` from a clean public GitHub repository after pushing your changes. The CLI creates a signed release and opens a catalog pull request. Maintainers review and sign the catalog separately.
+
+## Manual submission
+
 1. Read the [author guide](https://github.com/AgentKosticka/Offload/blob/main/docs/extensions.md). Publish source, versioned packages, permissions, a license and install instructions. Sign the package with your publisher key.
 2. Append a record to `index.json` in a pull request. Keep existing versions and use a unique lowercase short name matching the last section of your manifest ID. Use HTTPS release URLs. Include a link demonstrating publisher ownership.
 3. Run `python3 validate.py`. The checks verify metadata and signature syntax without executing submissions. Do not edit the index signature.

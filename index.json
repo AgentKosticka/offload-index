@@ -22,5 +22,29 @@
     "SHA256": "dac24d0ccb78a52a2b1468d06dd737c12ecd809ab1834a86811468585ba9aa73",
     "Key": "bafb38ade47c35a62ab3057014b033eccdf942552a7033e6b712da6392cca1f2",
     "Signature": "d7670755516b67215332d5004cb34bf3082e4977d4f3a92bc673651e49afd48a73be7fccfd7f6d7983088c0b99d0ce9bffbce8f8b003f7e082ae71d1ee589e0a"
+  },
+  {
+    "Name": "cmake",
+    "ID": "offload/cmake",
+    "Publisher": "offload",
+    "Version": "1.0.0-beta.2",
+    "Core": ">=1.0.0 <2.0.0",
+    "Description": "Build and test CMake projects with GCC, Clang, Ninja and ccache",
+    "URL": "https://github.com/AgentKosticka/offload-cmake/releases/download/v1.0.0-beta.2/extension.offload",
+    "SHA256": "f12732eef86c2f0b3294bf519bb362a40822194d2bd1675671e7891cc4681a16",
+    "Key": "bafb38ade47c35a62ab3057014b033eccdf942552a7033e6b712da6392cca1f2",
+    "Signature": "29566bcba9560f206d8e8511d5a3339d6029b8de2e380e0c1c502dd2c4144fc9e51eb032393debd95af761e66fdfc3a9707d60572f59a1d1822d1426f4761904"
+  },
+  {
+    "Name": "frc",
+    "ID": "offload/frc",
+    "Publisher": "offload",
+    "Version": "1.0.0-beta.2",
+    "Core": ">=1.0.0 <2.0.0",
+    "Description": "Build 2026 WPILib C++ projects with GradleRIO",
+    "URL": "https://github.com/AgentKosticka/offload-frc/releases/download/v1.0.0-beta.2/extension.offload",
+    "SHA256": "c7839aac11308cb7c5d780d627c5d258de3c232695223e34057bc37d18a8b2f6",
+    "Key": "bafb38ade47c35a62ab3057014b033eccdf942552a7033e6b712da6392cca1f2",
+    "Signature": "f1aea1f7d799db38d9fb47208042a732baa468605d0bcd5529d3852d3287c98c6a5d144231c4a02140cf261016ffb468bb9ce33a0fe9301faf2d0b18d16a2002"
   }
 ]
