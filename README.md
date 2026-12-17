@@ -2,6 +2,17 @@
 
 This repository publishes a signed catalog for the [Offload](https://github.com/AgentKosticka/Offload) CLI. Each record is a catalog-reviewed release and includes the extension's GitHub repository. Offload uses the signed catalog version as **latest verified** and reads the repository's signed GitHub releases to show **latest**. A newer repository release is visible immediately, but remains marked as not catalog reviewed. Installing a catalog version verifies its digest and publisher signature; choosing `NAME@latest` additionally checks the release signature against the publisher key trusted by the catalog. The catalog is free to mirror without running a registry service.
 
+## Current packages
+
+Upgrade the CLI and worker to Offload 1.0.0-beta.5 or later before installing these releases.
+
+| Package | Version | Features |
+| --- | --- | --- |
+| [FRC](https://github.com/AgentKosticka/offload-frc) | 1.0.0-beta.7 | WPILib C++ builds for roboRIO and SystemCore, Gradle cache exchange, GoogleTest and Catch2 |
+| [CMake](https://github.com/AgentKosticka/offload-cmake) | 1.0.0-beta.3 | Ninja builds, CTest and cross-host ccache reuse |
+
+Run `offload extension install frc` or `offload extension install cmake` and review the requested permissions.
+
 ## Submit an extension
 
 Run `offload extension publish --submit` from a clean public GitHub repository after pushing your changes. The CLI creates a signed release and opens a catalog pull request. Maintainers review and sign the catalog separately.

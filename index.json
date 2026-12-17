@@ -50,5 +50,31 @@
     "SHA256": "c7839aac11308cb7c5d780d627c5d258de3c232695223e34057bc37d18a8b2f6",
     "Key": "bafb38ade47c35a62ab3057014b033eccdf942552a7033e6b712da6392cca1f2",
     "Signature": "f1aea1f7d799db38d9fb47208042a732baa468605d0bcd5529d3852d3287c98c6a5d144231c4a02140cf261016ffb468bb9ce33a0fe9301faf2d0b18d16a2002"
+  },
+  {
+    "Name": "cmake",
+    "ID": "offload/cmake",
+    "Publisher": "offload",
+    "Repository": "AgentKosticka/offload-cmake",
+    "Version": "1.0.0-beta.3",
+    "Core": ">=1.0.0 <2.0.0",
+    "Description": "Build, test and cache CMake projects with GCC or Clang",
+    "URL": "https://github.com/AgentKosticka/offload-cmake/releases/download/v1.0.0-beta.3/extension.offload",
+    "SHA256": "6716106557d79ae99d248e50479333712a2515cc7a2c56c6162f1f5fb422820d",
+    "Key": "bafb38ade47c35a62ab3057014b033eccdf942552a7033e6b712da6392cca1f2",
+    "Signature": "368df86c860961e5df5b8d7c76050525264c10eff14fc3ead1b89fc0890d1f9f97a2491ededd19b22f2f50a5c2a40e5b3aa558e04452502cb60399547a81a60f"
+  },
+  {
+    "Name": "frc",
+    "ID": "offload/frc",
+    "Publisher": "offload",
+    "Repository": "AgentKosticka/offload-frc",
+    "Version": "1.0.0-beta.7",
+    "Core": ">=1.0.0 <2.0.0",
+    "Description": "Build WPILib C++ projects with the project's Gradle wrapper",
+    "URL": "https://github.com/AgentKosticka/offload-frc/releases/download/v1.0.0-beta.7/extension.offload",
+    "SHA256": "d77bbd7e1f754dae2c6ab2ae17bfea39566db1f9e6ef4c6dd6d9d1c0e5be29cd",
+    "Key": "bafb38ade47c35a62ab3057014b033eccdf942552a7033e6b712da6392cca1f2",
+    "Signature": "0daf1bf1a869f27d15d68bb5ca57e5380243e8a7aee6b95fae98d8cf15c96c315ed3544ef9c01a0ff71d200a3e36877c4bff9b374f76d43162caa815352eaf07"
   }
 ]
